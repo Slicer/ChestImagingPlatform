@@ -203,8 +203,8 @@ void cip::GeometryTopologyData::FillMetaFieldsBoundingBox(BOUNDINGBOX* bb){
   char userName[256];
 #ifdef _WIN32
   DWORD size = 256;
-  GetUserName( userName, &size );
-  GetComputerName(hostname, &size);
+  GetUserNameA( userName, &size );
+  GetComputerNameA(hostname, &size);
 #else
   gethostname(hostname, 256);
   getlogin_r(userName, 256);
@@ -295,8 +295,8 @@ void cip::GeometryTopologyData::FillMetaFieldsPoint(POINT* p){
   char userName[256];
 #ifdef _WIN32
   DWORD size = 256;
-  GetUserName( userName, &size );
-  GetComputerName(hostname, &size);
+  GetUserNameA( userName, &size );
+  GetComputerNameA(hostname, &size);
 #else
   gethostname(hostname, 256);
   getlogin_r(userName, 256);
